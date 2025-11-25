@@ -1,0 +1,45 @@
+:root {
+  --board-bg: #0079bf;
+  --list-bg: #ebecf0;
+  --card-bg: #ffffff;
+  --text-color: #172b4d;
+  --placeholder-color: #5e6c84;
+  --btn-primary: #0079bf;
+  --btn-hover: #026aa7;
+  --radius: 3px;
+  --spacing: 8px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--board-bg);
+  color: var(--text-color);
+  height: 100vh;
+  overflow: hidden;
+}
+
+#root {
+  height: 100%;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+input, textarea {
+  font-family: inherit;
+  border: none;
+  outline: none;
+}

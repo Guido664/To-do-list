@@ -1,0 +1,20 @@
+.app {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.board-header {
+    padding: var(--spacing);
+    background: rgba(0, 0, 0, 0.15);
+    color: white;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.board-canvas {
+    flex-grow: 1;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: var(--spacing);
+}
